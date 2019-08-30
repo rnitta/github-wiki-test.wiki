@@ -1,4 +1,4 @@
-This is Home page and images/test.png will there.
+This is Home page and `images/test.png` and `images/テスト.png` will there.
 
 # ascii characters
 `images/test.png`  
